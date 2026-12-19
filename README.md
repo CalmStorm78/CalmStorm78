@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm CalmStorm78
 
-<!--
-**CalmStorm78/CalmStorm78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who is into kernel hacking and thrifting
 
-Here are some ideas to get you started:
+> Hi! I'm a full-stack developer. Building things with Rust & WebAssembly. Enjoys hot sauce. Native Thai, conversational Finnish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `TypeScript` · `Dart` · `Python & pandas` · `Go` · `Python & PyTorch` · `Ruby`
+
+### These days
+
+- 📍 Around Boston, MA
+- 🧪 Exploring type systems
+
+### Languages
+
+- Native Czech, learning Greek
